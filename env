@@ -1,0 +1,43 @@
+##############################################################################
+# .env — Stokira Landing (producción)
+##############################################################################
+
+# ── Aplicación ──────────────────────────────────────────────────────────────
+APP_NAME="Stokira"
+APP_ENV=production
+APP_KEY=base64:unnAH5SPwrvzoGthKm/dLpxGLdj/ZqiQW+eoUt8SSek=
+APP_DEBUG=true
+APP_URL=https://gattidev.com/Prueba/stokira-sw
+
+# ── Base de datos ────────────────────────────────────────────────────────────
+# No se usa base de datos en este proyecto
+DB_CONNECTION=mysql
+DB_HOST=127.0.0.1
+DB_PORT=3306
+DB_DATABASE=tu_base_de_datos
+DB_USERNAME=tu_usuario
+DB_PASSWORD=tu_password
+
+# ── Email vía Gmail SMTP ─────────────────────────────────────────────────────
+MAIL_MAILER=smtp
+MAIL_HOST=smtp.gmail.com
+MAIL_PORT=587
+MAIL_USERNAME=gattidev323@gmail.com
+MAIL_PASSWORD=yvvazfwxttllzmqc
+MAIL_ENCRYPTION=tls
+MAIL_FROM_ADDRESS=gattidev323@gmail.com
+MAIL_FROM_NAME="Stokira"
+
+# ── Datos de contacto de Stokira ────────────────────────────────────────────
+STOKIRA_EMAIL=gattidev323@gmail.com
+STOKIRA_WHATSAPP=5492364626965
+STOKIRA_WA_MSG="Hola, quiero saber más sobre Stokira"
+
+# ── Caché / Sesiones (Hostinger shared: usar file) ──────────────────────────
+CACHE_STORE=file
+SESSION_DRIVER=file
+QUEUE_CONNECTION=sync
+
+# ── Log ─────────────────────────────────────────────────────────────────────
+LOG_CHANNEL=single
+LOG_LEVEL=error
